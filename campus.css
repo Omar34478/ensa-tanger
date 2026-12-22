@@ -742,3 +742,12 @@ a[data-route]:focus-visible,button:focus-visible,input:focus-visible,select:focu
  .campus-photo:after{background:linear-gradient(180deg,transparent 0%,#041d4c40 24%,#061e4bc7 49%,#061e4deb 94%)}
  .inner h1{font-size:clamp(1.7rem,8vw,2.1rem)}
 }
+
+/* Le menu occupe déjà sa propre colonne. Les marges du contenu
+   restent égales, quelle que soit la largeur du bureau. */
+@media screen and (min-width:1121px){
+  body{--gutter:clamp(24px,2vw,40px)}
+  .wrap{width:calc(100% - 2 * var(--gutter))}
+  .campus{margin-top:var(--gutter);gap:clamp(24px,2.1vw,44px)}
+  .service-desk .quick a{min-height:clamp(75px,4vw,100px)}
+}
